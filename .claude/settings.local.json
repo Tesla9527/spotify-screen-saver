@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm show:*)",
+      "Bash(npm install:*)",
+      "Bash(dir:*)",
+      "Bash(curl:*)",
+      "Bash(ELECTRON_SKIP_BINARY_DOWNLOAD=1 npm install:*)",
+      "Bash(node_modules/.bin/electron:*)",
+      "WebFetch(domain:developer.spotify.com)",
+      "Bash(ELECTRON_SKIP_BINARY_DOWNLOAD=1 npm run:*)",
+      "Bash(ls:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

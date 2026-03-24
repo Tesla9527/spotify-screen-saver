@@ -1,0 +1,38 @@
+{
+  "name": "spotify-screen-saver",
+  "version": "1.0.0",
+  "description": "iTunes-style Spotify album cover screensaver for Windows",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:config": "electron . /c",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.spotifyscreensaver.app",
+    "productName": "SpotifyScreensaver",
+    "win": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*"
+    ],
+    "extraResources": [
+      { "from": "config.js", "to": "config.js" }
+    ],
+    "directories": {
+      "output": "dist"
+    }
+  }
+}
